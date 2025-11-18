@@ -204,17 +204,3 @@ The app intelligently suggests:
 5. **Social Features**: Share trips with other drivers
 6. **Analytics Dashboard**: Track fuel savings over time
 7. **Push Notifications**: Remind to charge before long trips
-
-## 👤 Developer
-
-**Your Name**
-- Email: manishmourya7194@gmail.com
-- GitHub: github.com/manish7194
-
-## 📄 License
-
-This project was developed as part of the HUM Mobility Flutter Developer Assignment.
-
----
-
-**Built with ❤️ using Flutter for HUM Mobility**
